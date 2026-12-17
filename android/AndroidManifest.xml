@@ -1,0 +1,16 @@
+<!-- Reference only. cargo-apk generates the packaged manifest from Cargo.toml. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.zerolemon.driveforspeed" android:versionCode="16779776" android:versionName="0.10.0">
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34"/>
+    <uses-feature android:name="android.hardware.sensor.accelerometer" android:required="false"/>
+    <uses-feature android:name="android.hardware.vulkan.version" android:required="true" android:version="4194304"/>
+    <uses-feature android:name="android.hardware.touchscreen.multitouch" android:required="true"/>
+    <application android:debuggable="false" android:theme="@android:style/Theme.NoTitleBar.Fullscreen" android:hasCode="false" android:label="Drive for Speed">
+        <activity android:configChanges="orientation|keyboardHidden|screenSize" android:name="android.app.NativeActivity" android:screenOrientation="landscape" android:exported="true">
+            <meta-data android:name="android.app.lib_name" android:value="drive_for_speed"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
